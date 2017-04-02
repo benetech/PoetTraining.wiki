@@ -2,13 +2,11 @@ I'm kicking off this Wiki with Meeting Notes for Friday, March 31, 2107.
 
 Attendees: Ryan, Kalpit and David.
 
-# TOPICS
-
 ## Templates
 
 We don’t have templates for the UI, so we are using Bootstrap for UI layout. Ryan has posted the first Venn diagram template for review (April 01).
 
-Notes: the template is not complete: missing one step.
+Note: the template is not complete: missing one step.
 The flow is the start of an example
 brings up the Venn diagram.
 Click Next; Fill out the form; click Next. 
@@ -19,7 +17,7 @@ Next step: allow for it to be put into a text editor.
 Then Kalpit will add his code. 
 Once approved, Ryan will merge the branch. 
 
-## NOTES
+## Notes
 
 Kalpit did not have GitHub access, so Ryan provided that.
 
