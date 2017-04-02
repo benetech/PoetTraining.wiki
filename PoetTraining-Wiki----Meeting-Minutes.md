@@ -17,9 +17,10 @@ Next step: allow for it to be put into a text editor.
 Then Kalpit will add his code. 
 Once approved, Ryan will merge the branch. 
 
+https://github.com/benetech/PoetTraining/pull/23
+
 ## Notes
 
 Kalpit did not have GitHub access, so Ryan provided that.
 
 Kalpit, Ryan and David to meet weekly on Friday at 1:00pm PDT, 3:00pm CDT, and 4:00pm EDT. 
-
