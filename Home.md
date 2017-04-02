@@ -2,9 +2,9 @@ I'm kicking off this Wiki with Meeting Notes for Friday, March 31, 2107.
 
 Attendees: Ryan, Kalpit and David.
 
-#TOPICS#
+# TOPICS
 
-##Templates ##
+## Templates
 
 We don’t have templates for the UI, so we are using Bootstrap for UI layout. Ryan has posted the first Venn diagram template for review (April 01).
 
@@ -14,12 +14,12 @@ brings up the Venn diagram.
 Click Next; Fill out the form; click Next. 
 This generates the text. 
 
-##Next Steps## 
+## Next Steps
 Next step: allow for it to be put into a text editor.
 Then Kalpit will add his code. 
 Once approved, Ryan will merge the branch. 
 
-#NOTES#
+## NOTES
 
 Kalpit did not have GitHub access, so Ryan provided that.
 
