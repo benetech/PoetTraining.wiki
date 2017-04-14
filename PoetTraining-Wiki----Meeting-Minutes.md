@@ -1,3 +1,5 @@
+##Friday April 14, 2017
+
 Updated Meeting Notes for Friday, April 14, 2107.
 
 Attendees: Ryan David.
@@ -6,7 +8,7 @@ Attendees: Ryan David.
 
 No updates. Ryan has submitted code for review, waiting for input. 
 
-
+##Friday April 07, 2017
 
 I'm kicking off this Wiki with Meeting Notes for Friday, March 31, 2107.
 
