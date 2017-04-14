@@ -23,4 +23,4 @@ https://github.com/benetech/PoetTraining/pull/23
 
 Kalpit did not have GitHub access, so Ryan provided that.
 
-Kalpit, Ryan and David to meet weekly on Friday at 1:00pm PDT, 3:00pm CDT, and 4:00pm EDT. 
+Kalpit, Ryan and David to meet weekly on Fridays at 1:00pm PDT, 3:00pm CDT, and 4:00pm EDT. 
