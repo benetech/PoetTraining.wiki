@@ -4,8 +4,6 @@ Updated Meeting Notes for Friday, April 14, 2107.
 
 Attendees: Ryan David.
 
-## News
-
 No updates. Ryan has submitted code for review, waiting for input. 
 
 ## Friday April 07, 2017
